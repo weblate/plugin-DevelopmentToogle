@@ -1,1 +1,7 @@
-{}
+{
+    "DevelopmentToogle": {
+        "Disable": "Dezactivare mod de dezvoltare",
+        "Enable": "Activare mod de dezvoltare",
+        "Toggle": "Comutare mod de dezvoltare"
+    }
+}
