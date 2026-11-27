@@ -1,1 +1,7 @@
-{}
+{
+    "DevelopmentToogle": {
+        "Disable": "Deaktiver udviklingstilstand",
+        "Enable": "Aktiver udviklingstilstand",
+        "Toggle": "Slå udviklingstilstand til eller fra"
+    }
+}
