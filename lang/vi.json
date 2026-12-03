@@ -1,1 +1,7 @@
-{}
+{
+    "DevelopmentToogle": {
+        "Disable": "Tắt chế độ phát triển",
+        "Enable": "Bật chế độ phát triển",
+        "Toggle": "Bật/tắt chế độ phát triển"
+    }
+}
