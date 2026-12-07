@@ -1,1 +1,7 @@
-{}
+{
+    "DevelopmentToogle": {
+        "Disable": "Keela arendusrežiim",
+        "Enable": "Luba arendusrežiim",
+        "Toggle": "Lülita arendusrežiimi"
+    }
+}
