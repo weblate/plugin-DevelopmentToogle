@@ -1,1 +1,7 @@
-{}
+{
+    "DevelopmentToogle": {
+        "Disable": "Fejlesztői mód letiltása",
+        "Enable": "Fejlesztői mód engedélyezése",
+        "Toggle": "Fejlesztői mód átkapcsolása"
+    }
+}
