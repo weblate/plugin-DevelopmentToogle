@@ -1,1 +1,7 @@
-{}
+{
+    "DevelopmentToogle": {
+        "Disable": "Išjungti kūrimo režimą",
+        "Enable": "Įjungti kūrimo režimą",
+        "Toggle": "Perjungti kūrimo režimą"
+    }
+}
