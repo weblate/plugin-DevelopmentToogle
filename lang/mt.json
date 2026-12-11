@@ -1,1 +1,7 @@
-{}
+{
+    "DevelopmentToogle": {
+        "Disable": "Iddiżattiva l-modalità tal-iżvilupp",
+        "Enable": "Attiva l-modalità tal-iżvilupp",
+        "Toggle": "Aqleb il-modalità tal-iżvilupp"
+    }
+}
