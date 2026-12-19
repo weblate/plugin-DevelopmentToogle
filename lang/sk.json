@@ -1,1 +1,7 @@
-{}
+{
+    "DevelopmentToogle": {
+        "Disable": "Vypnúť vývojový režim",
+        "Enable": "Zapnúť vývojový režim",
+        "Toggle": "Prepnúť vývojový režim"
+    }
+}
