@@ -1,1 +1,7 @@
-{}
+{
+    "DevelopmentToogle": {
+        "Disable": "Poista kehitystila käytöstä",
+        "Enable": "Ota kehitystila käyttöön",
+        "Toggle": "Vaihda kehitystila päälle tai pois"
+    }
+}
