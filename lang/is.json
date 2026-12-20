@@ -1,1 +1,7 @@
-{}
+{
+    "DevelopmentToogle": {
+        "Disable": "Slökkva á þróunarham",
+        "Enable": "Kveikja á þróunarham",
+        "Toggle": "Kveikja/slökkva á þróunarham"
+    }
+}
