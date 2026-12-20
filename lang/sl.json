@@ -1,1 +1,7 @@
-{}
+{
+    "DevelopmentToogle": {
+        "Disable": "Onemogoči razvojni način",
+        "Enable": "Omogoči razvojni način",
+        "Toggle": "Preklopi razvojni način"
+    }
+}
